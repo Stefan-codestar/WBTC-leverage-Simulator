@@ -1,8 +1,8 @@
 {
   "wbtcSupplyApy": 0.47,
-  "usdcSupplyApy": 4.16,
-  "wbtcTvlUsd": 9937367,
-  "usdcTvlUsd": 130345770,
+  "usdcSupplyApy": 4.88,
+  "wbtcTvlUsd": 9728113,
+  "usdcTvlUsd": 125454778,
   "source": "DefiLlama yields API (fluid-lending, Ethereum)",
-  "updatedAt": "2026-12-21T03:52:34.547309Z"
+  "updatedAt": "2026-12-21T14:10:06.348372Z"
 }
